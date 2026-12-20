@@ -1,0 +1,12 @@
+{
+  "name": "kingkongking",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Interactive Diamond Sutra scrolling artwork",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "5.2.1"
+  }
+}

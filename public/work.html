@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KingKongKing</title>
+  <script>
+    const navigation = performance.getEntriesByType('navigation')[0];
+    if (navigation?.type === 'reload') {
+      window.location.replace('/');
+    }
+  </script>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/script.js"></script>
+</head>
+<body>
+  <div class="cosmic-background" aria-hidden="true">
+    <div id="cosmic-track">
+      <div class="cosmic-tile"></div>
+      <div class="cosmic-tile"></div>
+      <div class="cosmic-tile"></div>
+    </div>
+  </div>
+  <header class="masthead">
+    <h1><a class="home-link" href="/" aria-label="返回 KingKongKing 首頁">KingKongKing</a></h1>
+  </header>
+  <main id="sutra" aria-label="金剛經">
+    <div id="rows"></div>
+    <p id="status" role="status">載入經文中…</p>
+  </main>
+</body>
+</html>
