@@ -64,6 +64,7 @@ h1 {
   grid-template-columns: repeat(50, minmax(0, 1fr));
   align-items: center;
   text-align: center;
+  font-family: "DFKai-SB", "標楷體", "BiauKai", "KaiTi", serif;
   font-size: var(--font-size);
   line-height: 1;
   text-shadow: 0 1px 3px #000, 0 0 4px #000;
